@@ -14,6 +14,12 @@ three very specific, very relatable sins into one breath: a Friday-afternoon
 deploy, straight to prod with no safety net, and the classic "works on my
 machine" defence. The punchline lands on the first reading because the reader
 already knows the answer to "what could possibly go wrong?" — everything.
+What makes it sting instead of just amuse is the precision of the setup:
+"4:59 PM" and "on my laptop" are concrete details any engineer recognises
+instantly, so the overconfidence feels like a quote from a real incident
+post-mortem rather than a generic joke. The question at the end invites the
+reader to supply the disaster themselves, and every reader can — because
+they have lived it.
 
 ## Run it
 

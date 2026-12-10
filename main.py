@@ -4,6 +4,14 @@
 Prints one line to stdout and writes the exact same bytes to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
 
+The gate: the entry must be exactly one line of 70–140 characters — a
+single "famous last words" quote, no more, no less. This line fits at
+117 characters because it is one self-contained sentence that names the
+exact moment of overconfidence right before a production incident: a
+Friday-afternoon deploy, pushed straight to prod, defended only by
+"it worked on my machine". The reader already knows how the story ends,
+which is what makes the line the famous last words of the title.
+
 Deterministic: stdlib only, no network, no randomness, no clock.
 """
 
